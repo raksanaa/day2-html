@@ -1,0 +1,121 @@
+:root {
+  --accent: #4b2e83;
+  --card: #ffffff;
+  --text-dark: #222;
+  --muted: #555;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Background color (light violet) */
+body {
+  margin: 0;
+  background: #e6d8ff;   /* Light violet */
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--accent);
+  color: white;
+  padding: 25px 20px;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
+}
+
+.book-title {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.byline {
+  margin: 5px 0 15px;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* Navigation links */
+nav a {
+  background: white;
+  color: var(--accent);
+  padding: 8px 12px;
+  margin-right: 8px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+nav a:hover {
+  background: #f3eaff;
+}
+
+/* Chapter box styles */
+.chapter {
+  background: var(--card);
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  background-color: #d39bd6;
+  border-style: solid;
+  border-color: #5d166e;
+  border-width: 10px;
+}
+
+.chapter h2 {
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+/* Full Book Link Styling */
+.full-book-link:link {
+  color: rgb(16, 16, 16);          /* before visiting */
+  font-weight: bold;
+  text-decoration: none;
+    background-color: rgba(204, 200, 211, 0.558);
+    font-weight: bold;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-size: 18px;
+    border-style: solid;
+}
+
+.full-book-link:visited {
+  color: purple;         /* after visiting */
+}
+
+.full-book-link:hover,
+.full-book-link:active {
+  color: green;          /* while clicking or hovering */
+}
+ .full-book-link{
+    background-color: rgba(204, 200, 211, 0.558);
+    font-weight: bold;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-size: 18px;
+    border-style: solid;
+ }
+.full{
+    background-color: rgba(204, 200, 211, 0.558);
+    font-weight: bold;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+.full:link {
+  color: rgb(16, 16, 16);          /* before visiting */
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.full:visited {
+  color: purple;         /* after visiting */
+}
+
+.full:hover,
+.full:active {
+  color: green;          /* while clicking or hovering */
+}
